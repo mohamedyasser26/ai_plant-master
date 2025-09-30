@@ -1,0 +1,812 @@
+[
+  {
+    "Name": "الفتنة\r\nSweet Acacia",
+    "Scintific name": "Acacia farnesiana",
+    "Price (depending on size)": 200,
+    "Irrigation rates": "Low to moderate (every 2 weeks in summer, monthly in winter)",
+    "Optimal temperature for growth": "25-35°C (drought-tolerant)",
+    "Image": "assets/images/Sweet Acacia.jpg"
+  },
+  {
+    "Name": "اللبخ\r\nLebbek Tree",
+    "Scintific name": "Albizia lebbek",
+    "Price (depending on size)": 400,
+    "Irrigation rates": "Moderate (weekly in summer, reduced in winter)",
+    "Optimal temperature for growth": "20-30°C.",
+    "Image": "assets/images/Lebbek Tree.jpg"
+  },
+  {
+    "Name": "الأروكاريا\r\nNorfolk Island Pine",
+    "Scintific name": "Araucaria excelsa",
+    "Price (depending on size)": 500,
+    "Irrigation rates": "Keep soil moist but not soggy",
+    "Optimal temperature for growth": "15-25°C (frost-sensitive)",
+    "Image": "assets/images/Norfolk Island Pine.jpg"
+  },
+  {
+    "Name": "الأروكاريا الابرية\r\nBunya Pine",
+    "Scintific name": "Araucaria bidwillii",
+    "Price (depending on size)": 800,
+    "Irrigation rates": "Moderate (weekly in summer, biweekly in winter)",
+    "Optimal temperature for growth": "10-25°C (avoid extreme heat).",
+    "Image": "assets/images/Bunya Pine.jpg"
+  },
+  {
+    "Name": "خف الجمل\r\nPurple Orchid Tree",
+    "Scintific name": "Bauhinia purpurea",
+    "Price (depending on size)": 300,
+    "Irrigation rates": "Low to moderate (weekly)",
+    "Optimal temperature for growth": "18-30°C (drought-tolerant).",
+    "Image": "assets/images/Purple Orchid Tree.jpg"
+  },
+  {
+    "Name": "البومباكس\r\nRed Silk Cotton Tree",
+    "Scintific name": "Bombax malabaricum",
+    "Price (depending on size)": 500,
+    "Irrigation rates": "Moderate (twice weekly in summer, reduced in winter)",
+    "Optimal temperature for growth": "20-35°C (heat-loving).",
+    "Image": "assets/images/Red Silk Cotton Tree.jpg"
+  },
+  {
+    "Name": "فرشاة الزجاج\r\nBottlebrush",
+    "Scintific name": "Callistemon lanceolatus",
+    "Price (depending on size)": 200,
+    "Irrigation rates": "Keep soil consistently moist",
+    "Optimal temperature for growth": "15-28°C.",
+    "Image": "assets/images/Bottlebrush.jpg"
+  },
+  {
+    "Name": "خيار شمبر\r\nGolden Shower Tree",
+    "Scintific name": "Cassia fistula",
+    "Price (depending on size)": 400,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "20-35°C.",
+    "Image": "assets/images/Golden Shower Tree.jpg"
+  },
+  {
+    "Name": "كاسيا نودوزا\r\nPink Shower Tree",
+    "Scintific name": "Cassia nodosa",
+    "Price (depending on size)": 450,
+    "Irrigation rates": "Moderate (twice weekly in summer, weekly in winter)",
+    "Optimal temperature for growth": "20-32°C",
+    "Image": "assets/images/Pink Shower Tree.jpg"
+  },
+  {
+    "Name": "سدرلا\r\nToon Tree",
+    "Scintific name": "Cedrela toona",
+    "Price (depending on size)": 600,
+    "Irrigation rates": "Heavy in summer, moderate in winter",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Toon Tree.jpg"
+  },
+  {
+    "Name": "السرو\r\nMediterranean Cypress",
+    "Scintific name": "Cupressus sempervirens",
+    "Price (depending on size)": 300,
+    "Irrigation rates": "Low to moderate (biweekly)",
+    "Optimal temperature for growth": "-5 to 35°C",
+    "Image": "assets/images/Mediterranean Cypress.jpg"
+  },
+  {
+    "Name": "الأريثرينا\r\nIndian Coral Tree",
+    "Scintific name": "Erthrina indica",
+    "Price (depending on size)": 400,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Indian Coral Tree.jpg"
+  },
+  {
+    "Name": "فيكس بنجامينا\r\nWeeping Fig",
+    "Scintific name": "Ficus benjamina",
+    "Price (depending on size)": 300,
+    "Irrigation rates": "Moderate (twice a week in summer, every two weeks in winter)",
+    "Optimal temperature for growth": "16-24°C (not frost-tolerant)",
+    "Image": "assets/images/Weeping Fig.jpg"
+  },
+  {
+    "Name": "الفيكس البنغالى\r\nBanyan Tree",
+    "Scintific name": "Ficus benghalensis",
+    "Price (depending on size)": 800,
+    "Irrigation rates": "Moderate (twice weekly in summer, weekly in winter)",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/Banyan Tree.jpg"
+  },
+  {
+    "Name": "الفيكس المثلث\r\nMistletoe Fig",
+    "Scintific name": "Ficus deltoids",
+    "Price (depending on size)": 200,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "18-28°C",
+    "Image": "assets/images/Mistletoe Fig.jpg"
+  },
+  {
+    "Name": "فيكس ايلاستيكا\r\nRubber Plant",
+    "Scintific name": "Ficus elastica var decora",
+    "Price (depending on size)": 150,
+    "Irrigation rates": "Moderate (let soil dry between waterings)",
+    "Optimal temperature for growth": "16-27°C",
+    "Image": "assets/images/Rubber Plant.jpg"
+  },
+  {
+    "Name": "فيكس هاواى\r\nHawaiian Ficus",
+    "Scintific name": "Ficus Hawaii",
+    "Price (depending on size)": 250,
+    "Irrigation rates": "Moderate (every 5-7 days)",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Hawaiian Ficus.jpg"
+  },
+  {
+    "Name": "فيكس انفكتوريا\r\nWhite Fig",
+    "Scintific name": "Ficus infectoria",
+    "Price (depending on size)": 400,
+    "Irrigation rates": "Low to moderate (weekly)",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/White Fig.jpg"
+  },
+  {
+    "Name": "فيكس كامنجا\r\nFiddle-leaf Fig",
+    "Scintific name": "Ficus lyrata",
+    "Price (depending on size)": 350,
+    "Irrigation rates": "Moderate (every 5-10 days)",
+    "Optimal temperature for growth": "18-27°C",
+    "Image": "assets/images/Fiddle-leaf Fig.jpg"
+  },
+  {
+    "Name": "فيكس نتدا\r\nIndian Laurel Fig",
+    "Scintific name": "Ficus nitida ",
+    "Price (depending on size)": 500,
+    "Irrigation rates": "Moderate (twice weekly in summer)",
+    "Optimal temperature for growth": "15-35°C",
+    "Image": "assets/images/Indian Laurel Fig.jpg"
+  },
+  {
+    "Name": "فيكس الطبق\r\nBroad-leaved Fig",
+    "Scintific name": "Ficus platyphylla",
+    "Price (depending on size)": 300,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "20-32°C",
+    "Image": "assets/images/Broad-leaved Fig.jpg"
+  },
+  {
+    "Name": "فيكس لسان العصفور\r\nSacred Fig",
+    "Scintific name": "Ficus religiose",
+    "Price (depending on size)": 600,
+    "Irrigation rates": "Moderate (twice weekly in summer)",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/Sacred Fig.jpg"
+  },
+  {
+    "Name": "جاكرندا\r\nJacaranda",
+    "Scintific name": "Jacaranda ovalifolia",
+    "Price (depending on size)": 700,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "15-30°C",
+    "Image": "assets/images/Jacaranda.jpg"
+  },
+  {
+    "Name": "الكايا\r\nAfrican Mahogany",
+    "Scintific name": "Khaya senegalensis",
+    "Price (depending on size)": 800,
+    "Irrigation rates": "Moderate (weekly in summer, biweekly in winter)",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/African Mahogany.jpg"
+  },
+  {
+    "Name": "المشطورة\r\nSausage Tree",
+    "Scintific name": "Kigelia pinnata",
+    "Price (depending on size)": 600,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "18-32°C",
+    "Image": "assets/images/Sausage Tree.jpg"
+  },
+  {
+    "Name": "المانوليا\r\nSouthern Magnolia",
+    "Scintific name": "Magnolia grandiflora",
+    "Price (depending on size)": 1000,
+    "Irrigation rates": "Heavy (twice weekly in summer)",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Southern Magnolia.jpg"
+  },
+  {
+    "Name": "أبو المكارم\r\nTipu Tree",
+    "Scintific name": "Machaerium tipu",
+    "Price (depending on size)": 500,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Tipu Tree.jpg"
+  },
+  {
+    "Name": "الميلالوكا\r\nSwamp Paperbark",
+    "Scintific name": "Melaleuca ericifolia",
+    "Price (depending on size)": 300,
+    "Irrigation rates": "Heavy (prefers moist soil)",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Swamp Paperbark.jpg"
+  },
+  {
+    "Name": "الدراوكسيا\r\nJerusalem Thorn",
+    "Scintific name": "Parkinsoni aculeata",
+    "Price (depending on size)": 200,
+    "Irrigation rates": "Low (drought tolerant)",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/Jerusalem Thorn.jpg"
+  },
+  {
+    "Name": "بلتفورم\r\nAfrican Wattle",
+    "Scintific name": "Peltophorum africanum",
+    "Price (depending on size)": 400,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "18-32°C",
+    "Image": "assets/images/African Wattle.jpg"
+  },
+  {
+    "Name": "البولونيا\r\nEmpress Tree",
+    "Scintific name": "Paulownia tomentosa",
+    "Price (depending on size)": 600,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "15-30°C",
+    "Image": "assets/images/Empress Tree.jpg"
+  },
+  {
+    "Name": "الشنار\r\nOriental Plane Tree",
+    "Scintific name": "Platanus orientalis",
+    "Price (depending on size)": 800,
+    "Irrigation rates": "Heavy (twice weekly in summer)",
+    "Optimal temperature for growth": "10-30°C",
+    "Image": "assets/images/Oriental Plane Tree.jpg"
+  },
+  {
+    "Name": "البوانسيانا\r\nRoyal Poinciana",
+    "Scintific name": "Poinciana regia",
+    "Price (depending on size)": 700,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/Royal Poinciana.jpg"
+  },
+  {
+    "Name": "الحور الأبيض\r\nWhite Poplar",
+    "Scintific name": "Populus alba",
+    "Price (depending on size)": 300,
+    "Irrigation rates": "Heavy (needs consistently moist soil)",
+    "Optimal temperature for growth": "5-25°C",
+    "Image": "assets/images/White Poplar.jpg"
+  },
+  {
+    "Name": "الحور الأسود\r\nBlack Poplar",
+    "Scintific name": "Populus nigra",
+    "Price (depending on size)": 350,
+    "Irrigation rates": "Heavy (twice weekly in summer)",
+    "Optimal temperature for growth": "5-28°C",
+    "Image": "assets/images/Black Poplar.jpg"
+  },
+  {
+    "Name": "السنط الكاذب\r\nBlack Locust",
+    "Scintific name": "Robinia pseudoacacia",
+    "Price (depending on size)": 400,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "10-30°C",
+    "Image": "assets/images/Black Locust.jpg"
+  },
+  {
+    "Name": "صفصاف ام الشعور\r\nWeeping Willow",
+    "Scintific name": "Salix babylonica",
+    "Price (depending on size)": 500,
+    "Irrigation rates": "Very heavy (needs constantly wet soil)",
+    "Optimal temperature for growth": "10-25°C",
+    "Image": "assets/images/Weeping Willow.jpg"
+  },
+  {
+    "Name": "فلفل بورق رفيع\r\nPepper Tree",
+    "Scintific name": "Shinus molle",
+    "Price (depending on size)": 600,
+    "Irrigation rates": "Low (drought tolerant)",
+    "Optimal temperature for growth": "15-35°C",
+    "Image": "assets/images/Pepper Tree.jpg"
+  },
+  {
+    "Name": "فلفل بورق عريض \r\nBrazilian Pepper",
+    "Scintific name": "Shinus terebentifolius",
+    "Price (depending on size)": 500,
+    "Irrigation rates": "Moderate (biweekly)",
+    "Optimal temperature for growth": "18-32°C",
+    "Image": "assets/images/Brazilian Pepper.jpg"
+  },
+  {
+    "Name": "الأسباثوديا\r\nAfrican Tulip Tree",
+    "Scintific name": "Spathodea campanulata",
+    "Price (depending on size)": 700,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/African Tulip Tree.jpg"
+  },
+  {
+    "Name": "الماهوجنى\r\nWest Indian Mahogany",
+    "Scintific name": "Swietenia mahagoni",
+    "Price (depending on size)": 1000,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "20-32°C",
+    "Image": "assets/images/West Indian Mahogany.jpg"
+  },
+  {
+    "Name": "التاكسوديم\r\nBald Cypress",
+    "Scintific name": "Taxodium distichum",
+    "Price (depending on size)": 800,
+    "Irrigation rates": "Heavy (thrives in waterlogged soil)",
+    "Optimal temperature for growth": "10-28°C",
+    "Image": "assets/images/Bald Cypress.jpg"
+  },
+  {
+    "Name": "الصفير\r\nYellow Bells",
+    "Scintific name": "Tecoma stans",
+    "Price (depending on size)": 200,
+    "Irrigation rates": "Low to moderate (biweekly)",
+    "Optimal temperature for growth": "18-35°C",
+    "Image": "assets/images/Yellow Bells.jpg"
+  },
+  {
+    "Name": "الترميناليا\r\nArjuna Tree",
+    "Scintific name": "Termenalia arjuna",
+    "Price (depending on size)": 600,
+    "Irrigation rates": "Moderate (weekly)",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/Arjuna Tree.jpg"
+  },
+  {
+    "Name": "الجازانيا\r\nTreasure Flower",
+    "Scintific name": "Gazania splendens",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 3-4 days",
+    "Optimal temperature for growth": "15-25°C (tolerates up to 35°C)",
+    "Image": "assets/images/Treasure Flower.jpg"
+  },
+  {
+    "Name": "الجربيرا\r\nGerbera Daisy",
+    "Scintific name": "Jarbera jamesonii",
+    "Price (depending on size)": 50,
+    "Irrigation rates": "2-3 times per week",
+    "Optimal temperature for growth": "18-24°C (min. 10°C)",
+    "Image": "assets/images/Gerbera Daisy.jpg"
+  },
+  {
+    "Name": "الجارونيا العادية\r\nZonal Geranium",
+    "Scintific name": "Pelargonium zonal",
+    "Price (depending on size)": 30,
+    "Irrigation rates": "Every 2-3 days",
+    "Optimal temperature for growth": "15-25°C",
+    "Image": "assets/images/Zonal Geranium.jpg"
+  },
+  {
+    "Name": "العتر\r\nRose Geranium",
+    "Scintific name": "Pelargonium graveolens",
+    "Price (depending on size)": 40,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Rose Geranium.jpg"
+  },
+  {
+    "Name": "السلفيا الحمراء\r\nScarlet Sage",
+    "Scintific name": "Salvia splends",
+    "Price (depending on size)": 25,
+    "Irrigation rates": "2-3 times per week",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Scarlet Sage.jpg"
+  },
+  {
+    "Name": "السلفيا البنفسجية\r\nMealy Cup Sage",
+    "Scintific name": "Salvia farinaceae",
+    "Price (depending on size)": 30,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Mealy Cup Sage.jpg"
+  },
+  {
+    "Name": "الونكا\r\nMadagascar Periwinkle",
+    "Scintific name": "Vinca rosea",
+    "Price (depending on size)": 15,
+    "Irrigation rates": "Every 3-4 days",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Madagascar Periwinkle.jpg"
+  },
+  {
+    "Name": "أدونيس أوتومنالس\r\nPheasant's Eye",
+    "Scintific name": "Adonis autumnalis",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 3-4 days",
+    "Optimal temperature for growth": "20-35°C",
+    "Image": "assets/images/Pheasant's Eye.jpg"
+  },
+  {
+    "Name": "أجيراتم هوستنيانم\r\nFloss Flower",
+    "Scintific name": "Ageratum houstonianum",
+    "Price (depending on size)": 15,
+    "Irrigation rates": "2-3 times per week",
+    "Optimal temperature for growth": "15-25°C",
+    "Image": "assets/images/Floss Flower.jpg"
+  },
+  {
+    "Name": "الخطمية\r\nHollyhock",
+    "Scintific name": "Althea rosea",
+    "Price (depending on size)": 30,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "18-28°C",
+    "Image": "assets/images/Hollyhock.jpg"
+  },
+  {
+    "Name": "أنجالس لينيفوليا\r\nBlue Pimpernel",
+    "Scintific name": "Angallis linifolia",
+    "Price (depending on size)": 15,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "15-30°C",
+    "Image": "assets/images/Blue Pimpernel.jpg"
+  },
+  {
+    "Name": "حنك السبع\r\nSnapdragon",
+    "Scintific name": "Antirrhinum majus",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "2-3 times per week",
+    "Optimal temperature for growth": "10-25°C",
+    "Image": "assets/images/Snapdragon.jpg"
+  },
+  {
+    "Name": "أركتوتس جراند\r\nAfrican Daisy",
+    "Scintific name": "Arctotis grandis",
+    "Price (depending on size)": 25,
+    "Irrigation rates": "Every 4-5 days",
+    "Optimal temperature for growth": "12-25°C",
+    "Image": "assets/images/African Daisy.jpg"
+  },
+  {
+    "Name": "أكويليجيا فلجاريس\r\nColumbine",
+    "Scintific name": "Aquilegia vulgaris",
+    "Price (depending on size)": 40,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Columbine.jpg"
+  },
+  {
+    "Name": "البراشيكوم\r\nSwan River Daisy",
+    "Scintific name": "Brachycome iberidifolia",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "10-22°C",
+    "Image": "assets/images/Swan River Daisy.jpg"
+  },
+  {
+    "Name": "الأقحوان\r\nPot Marigold",
+    "Scintific name": "Calendula officinalis",
+    "Price (depending on size)": 15,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "15-26°C",
+    "Image": "assets/images/Pot Marigold.jpg"
+  },
+  {
+    "Name": "عرف الديك\r\nCelosia",
+    "Scintific name": "Celosia argentea",
+    "Price (depending on size)": 50,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "22–30°C",
+    "Image": "assets/images/Celosia.jpg"
+  },
+  {
+    "Name": "زهرة الجرس\r\nCanterbury Bells",
+    "Scintific name": "Campanula medium",
+    "Price (depending on size)": 35,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Canterbury Bells.jpg"
+  },
+  {
+    "Name": "شيرانشس شيرى\r\nWallflower",
+    "Scintific name": "Cheiranthus cheri",
+    "Price (depending on size)": 25,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "10-22°C",
+    "Image": "assets/images/Wallflower.jpg"
+  },
+  {
+    "Name": "المرجريت\r\nTricolor Daisy",
+    "Scintific name": "Chrysathemum carinatum",
+    "Price (depending on size)": 30,
+    "Irrigation rates": "2-3 times per week",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Tricolor Daisy.jpg"
+  },
+  {
+    "Name": "عين العفريت\r\nPlains Coreopsis",
+    "Scintific name": "Coreopsis tinctoria",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 3-4 days",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Plains Coreopsis.jpg"
+  },
+  {
+    "Name": "العايق\r\nRocket Larkspur",
+    "Scintific name": "Delphinium ajacis",
+    "Price (depending on size)": 40,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "12-24°C",
+    "Image": "assets/images/Rocket Larkspur.jpg"
+  },
+  {
+    "Name": "داينثس بارباتس\r\nSweet William",
+    "Scintific name": "Dianthus barbatus",
+    "Price (depending on size)": 25,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "15-26°C",
+    "Image": "assets/images/Sweet William.jpg"
+  },
+  {
+    "Name": "ديجيتالس\r\nFoxglove",
+    "Scintific name": "Digitalis purpurea",
+    "Price (depending on size)": 50,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "10-22°C",
+    "Image": "assets/images/Foxglove.jpg"
+  },
+  {
+    "Name": "الديمورفوتيكا البرتقالية\r\nAfrican Daisy ",
+    "Scintific name": "Demorphotheca aurantica",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 4 days",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/African Daisy.jpg"
+  },
+  {
+    "Name": "القطيفة\r\nAfrican Marigold",
+    "Scintific name": "Tagetes erecta",
+    "Price (depending on size)": 15,
+    "Irrigation rates": "Every 2-3 days",
+    "Optimal temperature for growth": "18-29°C",
+    "Image": "assets/images/African Marigold.jpg"
+  },
+  {
+    "Name": "جلارديا\r\nBlanket Flower",
+    "Scintific name": "Gaillardia pulchella",
+    "Price (depending on size)": 30,
+    "Irrigation rates": "Every 3-5 days",
+    "Optimal temperature for growth": "18-32°C",
+    "Image": "assets/images/Blanket Flower.jpg"
+  },
+  {
+    "Name": "المدنة\r\nGlobe Amaranth",
+    "Scintific name": "Gomphrena globsa",
+    "Price (depending on size)": 50,
+    "Irrigation rates": "2–3 times per week",
+    "Optimal temperature for growth": "15-30°C",
+    "Image": "assets/images/Globe Amaranth.jpg"
+  },
+  {
+    "Name": "جيبسوفيلا اليجانس\r\nBaby's Breath",
+    "Scintific name": "Gypsophilla elegans",
+    "Price (depending on size)": 40,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "15-26°C",
+    "Image": "assets/images/Baby's Breath.jpg"
+  },
+  {
+    "Name": "هليكريزم\r\nStrawflower",
+    "Scintific name": "Helichrysum bracteatum",
+    "Price (depending on size)": 30,
+    "Irrigation rates": "Every 4 days",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Strawflower.jpg"
+  },
+  {
+    "Name": "بسلة الزهور\r\nSweet Pea",
+    "Scintific name": "Lathyrus odoratus",
+    "Price (depending on size)": 35,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "12-24°C",
+    "Image": "assets/images/Sweet Pea.jpg"
+  },
+  {
+    "Name": "ليا الجانز\r\nTidy Tips",
+    "Scintific name": "Layia elegans",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 3-4 days",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Tidy Tips.jpg"
+  },
+  {
+    "Name": "لبتوسين ماريتما\r\nSea Dahlia",
+    "Scintific name": "Leptosyne marritima",
+    "Price (depending on size)": 25,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Sea Dahlia.jpg"
+  },
+  {
+    "Name": "كتان الزهور\r\nFlowering Flax",
+    "Scintific name": "Linum grandiflorum",
+    "Price (depending on size)": 15,
+    "Irrigation rates": "Every 4 days",
+    "Optimal temperature for growth": "12-25°C",
+    "Image": "assets/images/Flowering Flax.jpg"
+  },
+  {
+    "Name": "لوبيليا أورينس\r\nLobelia",
+    "Scintific name": "Lobelia orinus",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 2-3 days",
+    "Optimal temperature for growth": "15-26°C",
+    "Image": "assets/images/Lobelia.jpg"
+  },
+  {
+    "Name": "ترمس الزهور\r\nLupine",
+    "Scintific name": "Lupinus hartwegii",
+    "Price (depending on size)": 30,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "10-22°C",
+    "Image": "assets/images/Lupine.jpg"
+  },
+  {
+    "Name": "مالكوميا ماريتما\r\nVirginia Stock",
+    "Scintific name": "Malcomia maritima",
+    "Price (depending on size)": 15,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Virginia Stock.jpg"
+  },
+  {
+    "Name": "عباد الشمس\r\nSun flower",
+    "Scintific name": "Helianthus annus",
+    "Price (depending on size)": 80,
+    "Irrigation rates": "1–2 times per week",
+    "Optimal temperature for growth": "21-25°C",
+    "Image": "assets/images/=Sun flower.jpg"
+  },
+  {
+    "Name": "البنسيه\r\n Johnny Jump Up",
+    "Scintific name": "Viola tricolor",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "10-22°C",
+    "Image": "assets/images/ Johnny Jump Up.jpg"
+  },
+  {
+    "Name": "أبو خنجر\r\nNasturtium",
+    "Scintific name": "Tropaeolum majus",
+    "Price (depending on size)": 25,
+    "Irrigation rates": "Every 3-4 days",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Nasturtium.jpg"
+  },
+  {
+    "Name": "كوكيا\r\nMexican Fireweed",
+    "Scintific name": "Kockia tricophylla",
+    "Price (depending on size)": 50,
+    "Irrigation rates": "Every 4-5 days",
+    "Optimal temperature for growth": "15-30°C",
+    "Image": "assets/images/Mexican Fireweed.jpg"
+  },
+  {
+    "Name": "سيلين\r\nPink Catchfly",
+    "Scintific name": "Silene pendula ",
+    "Price (depending on size)": 20,
+    "Irrigation rates": "Every 3 days",
+    "Optimal temperature for growth": "12-25°C",
+    "Image": "assets/images/Pink Catchfly.jpg"
+  },
+  {
+    "Name": "سنسيو ألجانس\r\nPurple Groundsel",
+    "Scintific name": "Senecio elegans",
+    "Price (depending on size)": 25,
+    "Irrigation rates": "Every 3-4 days",
+    "Optimal temperature for growth": "15-26°C",
+    "Image": "assets/images/Purple Groundsel.jpg"
+  },
+  {
+    "Name": "رأس العبد\r\nPincushion Flower",
+    "Scintific name": "Scabiosa atropurpurea",
+    "Price (depending on size)": 30,
+    "Irrigation rates": "Twice weekly",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Pincushion Flower.jpg"
+  },
+  {
+    "Name": "البيتونيا\r\nPetunia",
+    "Scintific name": "Petonia hybrida",
+    "Price (depending on size)": 15,
+    "Irrigation rates": "Every 2-3 days",
+    "Optimal temperature for growth": "18-32°C",
+    "Image": "assets/images/Petunia.jpg"
+  },
+  {
+    "Name": "الأجاف\r\nCentury Plant",
+    "Scintific name": "Agave amricana",
+    "Price (depending on size)": 150,
+    "Irrigation rates": "Every 10-15 days",
+    "Optimal temperature for growth": "10-35°C",
+    "Image": "assets/images/Century Plant.jpg"
+  },
+  {
+    "Name": "الصبار البلدى\r\nAloe Vera",
+    "Scintific name": "Aloe vera",
+    "Price (depending on size)": 50,
+    "Irrigation rates": "Every 7-10 days",
+    "Optimal temperature for growth": "15-30°C",
+    "Image": "assets/images/Aloe Vera.jpg"
+  },
+  {
+    "Name": "الصبار البلدى\r\nAloes Vera",
+    "Scintific name": "Aloe vera",
+    "Price (depending on size)": 50,
+    "Irrigation rates": "Every 7-10 days",
+    "Optimal temperature for growth": "15-30°C",
+    "Image": "assets/images/Aloe Vera.jpg"
+  },
+  {
+    "Name": "الشمعدان\r\nColumnar Cactus",
+    "Scintific name": "Cereus sp",
+    "Price (depending on size)": 200,
+    "Irrigation rates": "Every 10-14 days",
+    "Optimal temperature for growth": "15-38°C",
+    "Image": "assets/images/Columnar Cactus.jpg"
+  },
+  {
+    "Name": "عمة القاضى\r\nGolden Barrel Cactus",
+    "Scintific name": "Echinocactus grusonii",
+    "Price (depending on size)": 250,
+    "Irrigation rates": "Every 15-20 days",
+    "Optimal temperature for growth": "18-40°C",
+    "Image": "assets/images/Golden Barrel Cactus.jpg"
+  },
+  {
+    "Name": "دم المسيح\r\nCrown of Thorns",
+    "Scintific name": "Euphorbia splendens",
+    "Price (depending on size)": 100,
+    "Irrigation rates": "Every 10-12 days",
+    "Optimal temperature for growth": "15-35°C",
+    "Image": "assets/images/Crown of Thorns.jpg"
+  },
+  {
+    "Name": "الفوركاريا\r\nMauritius Hemp",
+    "Scintific name": "Furcraea foetida",
+    "Price (depending on size)": 300,
+    "Irrigation rates": "Every 7-10 days",
+    "Optimal temperature for growth": "10-32°C",
+    "Image": "assets/images/Mauritius Hemp.jpg"
+  },
+  {
+    "Name": "ذيل البرص\r\nZebra Plant",
+    "Scintific name": "Haworthia fasciata",
+    "Price (depending on size)": 80,
+    "Irrigation rates": "Every 10 days",
+    "Optimal temperature for growth": "15-28°C",
+    "Image": "assets/images/Zebra Plant.jpg"
+  },
+  {
+    "Name": "الكلانشو\r\nPenwiper Plant",
+    "Scintific name": "Kalanchoe marmorata",
+    "Price (depending on size)": 70,
+    "Irrigation rates": "Weekly",
+    "Optimal temperature for growth": "18-30°C",
+    "Image": "assets/images/Penwiper Plant.jpg"
+  },
+  {
+    "Name": "جلد النمر\r\nSnake Plant",
+    "Scintific name": "Sansevieria guineensis",
+    "Price (depending on size)": 100,
+    "Irrigation rates": "Every 10-14 days",
+    "Optimal temperature for growth": "15-35°C",
+    "Image": "assets/images/Snake Plant.jpg"
+  },
+  {
+    "Name": "ابرة ادم\r\nSpanish Dagger",
+    "Scintific name": "Yucca gloriosa",
+    "Price (depending on size)": 400,
+    "Irrigation rates": "Every 10-15 days",
+    "Optimal temperature for growth": "10-38°C",
+    "Image": "assets/images/Spanish Dagger.jpg"
+  },
+  {
+    "Name": "اليوكا\r\nOval-leaf Yucca",
+    "Scintific name": "Yucca ovalifolia",
+    "Price (depending on size)": 350,
+    "Irrigation rates": "Every 10-12 days",
+    "Optimal temperature for growth": "10-35°C",
+    "Image": "assets/images/Oval-leaf Yucca.jpg"
+  }
+]
+
+

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "451929276598",
+    "project_id": "plant-ai-2902a",
+    "storage_bucket": "plant-ai-2902a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451929276598:android:0392c6e18cfb1c6246a617",
+        "android_client_info": {
+          "package_name": "com.tech.plantai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZRqUpkmuruPuh2Do8IRHfYzCaBsjDUVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
